@@ -1,0 +1,178 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\SpecFlowBDDAutomationFramework-main\\SpecFlowBDDAutomationFramework-main\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E10F6A73-9392-463B-9B54-ACC903F93745}|SpecFlowBDDAutomationFramework.csproj|d:\\specflowbddautomationframework-main\\specflowbddautomationframework-main\\stepdefinitions\\datadriventestingstepdefinitions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E10F6A73-9392-463B-9B54-ACC903F93745}|SpecFlowBDDAutomationFramework.csproj|solutionrelative:stepdefinitions\\datadriventestingstepdefinitions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E10F6A73-9392-463B-9B54-ACC903F93745}|SpecFlowBDDAutomationFramework.csproj|d:\\specflowbddautomationframework-main\\specflowbddautomationframework-main\\stepdefinitions\\calculatorstepdefinitions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E10F6A73-9392-463B-9B54-ACC903F93745}|SpecFlowBDDAutomationFramework.csproj|solutionrelative:stepdefinitions\\calculatorstepdefinitions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E10F6A73-9392-463B-9B54-ACC903F93745}|SpecFlowBDDAutomationFramework.csproj|d:\\specflowbddautomationframework-main\\specflowbddautomationframework-main\\testresults\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E10F6A73-9392-463B-9B54-ACC903F93745}|SpecFlowBDDAutomationFramework.csproj|solutionrelative:testresults\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E10F6A73-9392-463B-9B54-ACC903F93745}|SpecFlowBDDAutomationFramework.csproj|d:\\specflowbddautomationframework-main\\specflowbddautomationframework-main\\features\\pageobjectmodel.feature||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{E10F6A73-9392-463B-9B54-ACC903F93745}|SpecFlowBDDAutomationFramework.csproj|solutionrelative:features\\pageobjectmodel.feature||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E10F6A73-9392-463B-9B54-ACC903F93745}|SpecFlowBDDAutomationFramework.csproj|d:\\specflowbddautomationframework-main\\specflowbddautomationframework-main\\stepdefinitions\\pageobjectmodelstepdefinitions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E10F6A73-9392-463B-9B54-ACC903F93745}|SpecFlowBDDAutomationFramework.csproj|solutionrelative:stepdefinitions\\pageobjectmodelstepdefinitions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E10F6A73-9392-463B-9B54-ACC903F93745}|SpecFlowBDDAutomationFramework.csproj|d:\\specflowbddautomationframework-main\\specflowbddautomationframework-main\\pages\\channelpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E10F6A73-9392-463B-9B54-ACC903F93745}|SpecFlowBDDAutomationFramework.csproj|solutionrelative:pages\\channelpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E10F6A73-9392-463B-9B54-ACC903F93745}|SpecFlowBDDAutomationFramework.csproj|d:\\specflowbddautomationframework-main\\specflowbddautomationframework-main\\pages\\resultpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E10F6A73-9392-463B-9B54-ACC903F93745}|SpecFlowBDDAutomationFramework.csproj|solutionrelative:pages\\resultpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E10F6A73-9392-463B-9B54-ACC903F93745}|SpecFlowBDDAutomationFramework.csproj|d:\\specflowbddautomationframework-main\\specflowbddautomationframework-main\\pages\\searchpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E10F6A73-9392-463B-9B54-ACC903F93745}|SpecFlowBDDAutomationFramework.csproj|solutionrelative:pages\\searchpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E10F6A73-9392-463B-9B54-ACC903F93745}|SpecFlowBDDAutomationFramework.csproj|d:\\specflowbddautomationframework-main\\specflowbddautomationframework-main\\specflowbddautomationframework.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{E10F6A73-9392-463B-9B54-ACC903F93745}|SpecFlowBDDAutomationFramework.csproj|solutionrelative:specflowbddautomationframework.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CalculatorStepDefinitions.cs",
+              "DocumentMoniker": "D:\\SpecFlowBDDAutomationFramework-main\\SpecFlowBDDAutomationFramework-main\\StepDefinitions\\CalculatorStepDefinitions.cs",
+              "RelativeDocumentMoniker": "StepDefinitions\\CalculatorStepDefinitions.cs",
+              "ToolTip": "D:\\SpecFlowBDDAutomationFramework-main\\SpecFlowBDDAutomationFramework-main\\StepDefinitions\\CalculatorStepDefinitions.cs",
+              "RelativeToolTip": "StepDefinitions\\CalculatorStepDefinitions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T19:27:28.071Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DataDrivenTestingStepDefinitions.cs",
+              "DocumentMoniker": "D:\\SpecFlowBDDAutomationFramework-main\\SpecFlowBDDAutomationFramework-main\\StepDefinitions\\DataDrivenTestingStepDefinitions.cs",
+              "RelativeDocumentMoniker": "StepDefinitions\\DataDrivenTestingStepDefinitions.cs",
+              "ToolTip": "D:\\SpecFlowBDDAutomationFramework-main\\SpecFlowBDDAutomationFramework-main\\StepDefinitions\\DataDrivenTestingStepDefinitions.cs",
+              "RelativeToolTip": "StepDefinitions\\DataDrivenTestingStepDefinitions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T18:41:17.489Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "index.html",
+              "DocumentMoniker": "D:\\SpecFlowBDDAutomationFramework-main\\SpecFlowBDDAutomationFramework-main\\TestResults\\index.html",
+              "RelativeDocumentMoniker": "TestResults\\index.html",
+              "ToolTip": "D:\\SpecFlowBDDAutomationFramework-main\\SpecFlowBDDAutomationFramework-main\\TestResults\\index.html",
+              "RelativeToolTip": "TestResults\\index.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-10-09T18:40:04.629Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ChannelPage.cs",
+              "DocumentMoniker": "D:\\SpecFlowBDDAutomationFramework-main\\SpecFlowBDDAutomationFramework-main\\Pages\\ChannelPage.cs",
+              "RelativeDocumentMoniker": "Pages\\ChannelPage.cs",
+              "ToolTip": "D:\\SpecFlowBDDAutomationFramework-main\\SpecFlowBDDAutomationFramework-main\\Pages\\ChannelPage.cs",
+              "RelativeToolTip": "Pages\\ChannelPage.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAABIAAAAeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T18:39:46.19Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ResultPage.cs",
+              "DocumentMoniker": "D:\\SpecFlowBDDAutomationFramework-main\\SpecFlowBDDAutomationFramework-main\\Pages\\ResultPage.cs",
+              "RelativeDocumentMoniker": "Pages\\ResultPage.cs",
+              "ToolTip": "D:\\SpecFlowBDDAutomationFramework-main\\SpecFlowBDDAutomationFramework-main\\Pages\\ResultPage.cs",
+              "RelativeToolTip": "Pages\\ResultPage.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAABQAAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T18:39:46.253Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SearchPage.cs",
+              "DocumentMoniker": "D:\\SpecFlowBDDAutomationFramework-main\\SpecFlowBDDAutomationFramework-main\\Pages\\SearchPage.cs",
+              "RelativeDocumentMoniker": "Pages\\SearchPage.cs",
+              "ToolTip": "D:\\SpecFlowBDDAutomationFramework-main\\SpecFlowBDDAutomationFramework-main\\Pages\\SearchPage.cs",
+              "RelativeToolTip": "Pages\\SearchPage.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAbAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T18:39:46.256Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PageObjectModelStepDefinitions.cs",
+              "DocumentMoniker": "D:\\SpecFlowBDDAutomationFramework-main\\SpecFlowBDDAutomationFramework-main\\StepDefinitions\\PageObjectModelStepDefinitions.cs",
+              "RelativeDocumentMoniker": "StepDefinitions\\PageObjectModelStepDefinitions.cs",
+              "ToolTip": "D:\\SpecFlowBDDAutomationFramework-main\\SpecFlowBDDAutomationFramework-main\\StepDefinitions\\PageObjectModelStepDefinitions.cs",
+              "RelativeToolTip": "StepDefinitions\\PageObjectModelStepDefinitions.cs",
+              "ViewState": "AQIAACIAAAAAAAAAAAAmwC4AAAAtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T18:39:46.256Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PageObjectModel.feature",
+              "DocumentMoniker": "D:\\SpecFlowBDDAutomationFramework-main\\SpecFlowBDDAutomationFramework-main\\Features\\PageObjectModel.feature",
+              "RelativeDocumentMoniker": "Features\\PageObjectModel.feature",
+              "ToolTip": "D:\\SpecFlowBDDAutomationFramework-main\\SpecFlowBDDAutomationFramework-main\\Features\\PageObjectModel.feature",
+              "RelativeToolTip": "Features\\PageObjectModel.feature",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAPtSURBVDhPdZTLb1RVHMc/59x75965M3Q6M31RYaBprVAgGDFUEQiIgroBV0JcmLjwsZIYXbnWP8CNe6NREiWEkJBAIo9EUwpINaANIW3pAzptmemUuXfmPo8LZvpK/K5Ozvn9Pud7zu\u002BXn\u002BD/9FU2yc7ERqAAdAAxMItiirt\u002BkW/K9fUpKKXEmo23gS9kiuHMfjr0Y9hydwNmNiLqKB5Ti\u002B8wEV7gu8ptFuLaaoS2vHrFlByze\u002Bg1j6OZH6DLAwLxghRyo0LlQeQ0obUJIbqUQYGs7KNV\u002BuxIlLBklelwHfBNu4s99hEqxococTCl27mBln6jJ71FVAOXjXYnu1sHhKWZiQWvlEOKXgpGmj7jMUtxkRHfWwG2ScFL5kEKxingiERqXVYHJwsnONy5j0l3hsH8Ht4rHEcpuFX\u002BC0ACW4EKs\u002BE0E\u002BEjHIUE4NOMzaB1CDgskKJFTxOoEEtLssUusCszwL62l9mgpwnVs6c1ZABH2W/t57MMADoAphhAFz2WtNLPb\u002BgRn2/7hBl3lofONL/P3\u002BBhbYYJd5JYKcaqD5uwZkE3gehDkAeePHMIvUB7RKQFKkAg6E52Ug4qDJfvMFad4GZphKEnt5lyZ5rAppIoOojZROMfAHKAHcQh816J4YU/KdbnqYYO1dDBCV3K/iJB7NNm5uhL99CWyKOJ5ZqmgLbVQAAEAhAEKmQxqOAEDrGKkQgkkqzZymvtezm15V0OtA9ia8lmqmx\u002BXxM4Bzi2nmRHpp/T/R/xRudBtqYLZPQMGaOFvJnFEhabk92803WE0/0fkzOzTWANKLPcNq8nJTltj1Jqey3yRLE\u002Bx7W5ITbbz3Go/VUSusne/IscaB/kaehw4dElhksj3K2M4sd\u002BCGqIcnyW32rOM4fXapOMB/\u002BEKpye8xY4P3OJ4dIdbD3JQGs/hjRIaSl2ZbYjkVyZ\u002B4PLs1dxQhdgmrHgAddqpRWHY6FHQbfoNfIK1VOP60ZCGqI72YUbu1yfG6ISLJHWU4y7k9yt/Es9ritQIair3PQv8qtzn1W9BO\u002BnWzhqv4UhvkSwA0hY0hKalMIJXQSShJYgVhFBHKjG9Cnix19zqfYLP1bnVxwCTIYBTjzLLvNeo0lbIxXZQRw2CqeIVUSkIhqwCvAtZ6oXuVybwVNqLdBTisWoTjleYJs5jsaDRuUMoH05DjzgPr76gTPVs9yoj1OK/ebhChDAUYpi6KGLKcaDCSRLZLUssBNwgSlgiCfRea7XznLZfUBJeasRa4E07v/bV4z4VTr0OtsS6cZUGQV1hXL8M7f8c3z/9BEe0fr0tRN7vU5uyHAitRnoBkYRUZFzrsdPzvrIZf0HlF2bQabSBKQAAAAASUVORK5CYII=",
+              "WhenOpened": "2025-10-09T18:39:46.261Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SpecFlowBDDAutomationFramework.csproj",
+              "DocumentMoniker": "D:\\SpecFlowBDDAutomationFramework-main\\SpecFlowBDDAutomationFramework-main\\SpecFlowBDDAutomationFramework.csproj",
+              "RelativeDocumentMoniker": "SpecFlowBDDAutomationFramework.csproj",
+              "ToolTip": "D:\\SpecFlowBDDAutomationFramework-main\\SpecFlowBDDAutomationFramework-main\\SpecFlowBDDAutomationFramework.csproj",
+              "RelativeToolTip": "SpecFlowBDDAutomationFramework.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-09T18:39:46.261Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
